@@ -13,7 +13,7 @@ def clean_html(html):
     return BeautifulSoup(html, "html.parser").get_text(" ", strip=True)
 
 # mốc thời gian cố định
-BASE_DATE = datetime(2026, 1, 20)
+BASE_DATE = datetime(2026, 1, 26)
 
 def calc_remain_days(deadline_str):
     if not deadline_str:
@@ -55,8 +55,8 @@ with sync_playwright() as p:
 
     # scroll để load thêm job
     for _ in range(8):
-        page.mouse.wheel(0, 8000)
-        page.wait_for_timeout(30000)
+        page.mouse.wheel(0, 4000)
+        page.wait_for_timeout(10000)
 
     browser.close()
 
