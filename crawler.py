@@ -55,8 +55,8 @@ with sync_playwright() as p:
 
     # scroll để load thêm job
     for _ in range(8):
-        page.mouse.wheel(0, 4000)
-        page.wait_for_timeout(10000)
+        page.mouse.wheel(0, 6000)
+        page.wait_for_timeout(20000)
 
     browser.close()
 
